@@ -46,12 +46,14 @@ def home():
             <h3>AWS Components</h3>
 
             <ul>
-                <li>VPC - Planned</li>
-                <li>ECS Fargate - Planned</li>
+                <li>Custom VPC - Planned</li>
+                <li>ECS Fargate - Implemented</li>
                 <li>Application Load Balancer - Planned</li>
                 <li>RDS - Planned</li>
-                <li>CloudWatch - Planned</li>
+                <li>CloudWatch - Implemented</li>
                 <li>Secrets Manager - Planned</li>
+                <li>Amazon ECR - Implemented</li>
+                <li>GitHub Actions CI/CD with OIDC - Implemented</li>
             </ul>
         </body>
     </html>
