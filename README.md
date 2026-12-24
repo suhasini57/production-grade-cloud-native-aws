@@ -131,6 +131,10 @@ The deployment process runs after the required testing and image-building stages
 
 ![Local Docker Compose health check](docs/images/health-check.png)
 
+**Health check running on ECS Fargate:**
+
+![Health check on ECS Fargate](docs/images/ecs-health-check.png)
+
 **Availability note:** The ECS service is not continuously running while its desired count is zero. Running Fargate tasks can incur charges.
 
 ## 7. Repository Structure
